@@ -26,11 +26,10 @@
 
 I'm a   graduate in **Computer Engineering from NUST** and currently working full-time as a **Full Stack Engineer at [Zapply](https://zapply.com)** (US-based, remote).
 
-I specialize in **full-stack engineering**  and  — from building LangGraph-powered agentic workflows to shipping production React frontend applications. I've worked across the stack: backend APIs, AI pipelines, and desktop tools.
+I specialize in **full-stack engineering with 2 years Experience**    — from building LangGraph-powered agentic workflows to shipping production React full stack applications. I've worked across the stack: backend APIs, AI pipelines, and desktop tools.
 
-- 🔭 Currently building autofill automation @ **Zapply**
-- 🤖 Deeply interested in **LLM agents, AI workflows, and agentic systems & FULL-STACK DEVELOPMENT**
-- 📫 Reach me: **sh5suhaib.pk@gmail.com**
+- 🔭 Currently building  @ **Zapply**
+- 📫 Reach me: **shaheersuhaib.tech@gmail.com**
 
 ---
 
